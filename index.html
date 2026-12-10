@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NavaEsseza Colombia | Perfumes árabes originales</title>
+  <meta name="description" content="Perfumes árabes y de nicho originales en Colombia. Orientica, Al Haramain y más. Pide por WhatsApp y recibe en todo el país.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#inicio" aria-label="NavaEsseza Colombia, inicio">NavaEsseza<span>Colombia</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#por-que">Por qué elegirnos</a>
+      <a href="#como-comprar">Cómo comprar</a>
+      <a href="#contacto" class="nav-cta">Pedir ahora</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <h1>Perfumes árabes originales, directo a tu puerta.</h1>
+        <p>Ámbar, oud y resinas en frascos que se ven tan bien como huelen. Selección cuidada, envíos a toda Colombia y atención por WhatsApp.</p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn btn-dark">Ver catálogo</a>
+          <a href="#contacto" class="btn btn-ghost">Hablar con un asesor</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="images/Imagen_catalogo_1.avif" alt="Orientica Amber Rouge, eau de parfum con su caja roja" width="1080" height="1080">
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="section" id="catalogo">
+      <div class="section-head">
+        <h2>Catálogo</h2>
+        <p>Toca un perfume para ver el detalle y pedirlo.</p>
+      </div>
+      <div class="grid" id="productGrid" aria-live="polite"></div>
+    </section>
+
+    <!-- POR QUÉ -->
+    <section class="section section-alt" id="por-que">
+      <div class="section-head">
+        <h2>Compra con tranquilidad</h2>
+      </div>
+      <div class="features">
+        <article>
+          <h3>Productos originales</h3>
+          <p>Frascos sellados, en su caja de fábrica, de casas como Orientica y Al Haramain.</p>
+        </article>
+        <article>
+          <h3>Envíos a toda Colombia</h3>
+          <p>Despachamos a tu ciudad y te enviamos la guía para que sigas el paquete.</p>
+        </article>
+        <article>
+          <h3>Asesoría personalizada</h3>
+          <p>Cuéntanos qué aromas te gustan y te recomendamos el perfume que mejor te queda.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CÓMO COMPRAR -->
+    <section class="section" id="como-comprar">
+      <div class="section-head">
+        <h2>Cómo comprar</h2>
+      </div>
+      <ol class="steps">
+        <li><strong>Elige tu perfume</strong> en el catálogo o pídenos una recomendación.</li>
+        <li><strong>Escríbenos por WhatsApp</strong> y confirma precio, disponibilidad y ciudad de envío.</li>
+        <li><strong>Paga y recibe</strong> tu pedido en casa con guía de seguimiento.</li>
+      </ol>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact" id="contacto">
+      <div class="contact-copy">
+        <h2>Haz tu pedido</h2>
+        <p>Llena el formulario y se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+      </div>
+      <form class="form" id="contactForm" novalidate>
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+        <p class="error" id="errNombre" role="alert"></p>
+
+        <label for="ciudad">Ciudad</label>
+        <input id="ciudad" name="ciudad" type="text" autocomplete="address-level2" required>
+        <p class="error" id="errCiudad" role="alert"></p>
+
+        <label for="perfume">Perfume de interés</label>
+        <select id="perfume" name="perfume"></select>
+
+        <label for="mensaje">Mensaje (opcional)</label>
+        <textarea id="mensaje" name="mensaje" rows="3"></textarea>
+
+        <button type="submit" class="btn btn-dark">Enviar por WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="logo">NavaEsseza<span>Colombia</span></p>
+    <p>&copy; <span id="year"></span> NavaEsseza Colombia. Todos los derechos reservados.</p>
+  </footer>
+
+  <a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11 19.9L3 29l6.3-1.9A13 13 0 1 0 16 3Zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.7 1.1 1.1-3.6-.3-.4A10.7 10.7 0 1 1 16 26.700Zm5.900-8c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700 6.400 6.400 0 0 0 1.400 3.400 14.600 14.600 0 0 0 5.600 4.900c2.100.9 2.900 1 3.900.8a3.300 3.300 0 0 0 2.200-1.600 2.700 2.700 0 0 0 .2-1.600c-.1-.1-.3-.2-.6-.4Z"/></svg>
+  </a>
+
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Cerrar">&times;</button>
+    <div class="modal-body">
+      <div class="modal-gallery">
+        <img id="modalImg" alt="" width="600" height="600">
+        <div class="thumbs" id="modalThumbs"></div>
+      </div>
+      <div class="modal-info">
+        <p class="brand" id="modalBrand"></p>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <ul class="tags" id="modalTags"></ul>
+        <a class="btn btn-dark" id="modalBuy" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
