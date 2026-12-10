@@ -1,5 +1,5 @@
-/* ===== Configuración: cambia estos datos ===== */
-const WHATSAPP_NUMBER = "573000000000"; // Código país + número, sin + ni espacios
+
+const WHATSAPP_NUMBER = "5731249953"; 
 
 const PRODUCTS = [
   {
@@ -22,14 +22,14 @@ const PRODUCTS = [
   }
 ];
 
-/* ===== Utilidades ===== */
+
 const $ = (sel) => document.querySelector(sel);
 
 function waLink(text) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 }
 
-/* ===== Catálogo ===== */
+/*  El CATALOGO  */
 const grid = $("#productGrid");
 
 PRODUCTS.forEach((p) => {
@@ -49,13 +49,13 @@ PRODUCTS.forEach((p) => {
   grid.appendChild(card);
 });
 
-/* Selector del formulario */
+/*  FORMULARIO */
 const select = $("#perfume");
 select.innerHTML =
   `<option value="">Quiero una recomendación</option>` +
   PRODUCTS.map((p) => `<option value="${p.name}">${p.name}</option>`).join("");
 
-/* ===== Modal ===== */
+/*  MODAL */
 const modal = $("#modal");
 
 function openModal(p) {
@@ -93,7 +93,7 @@ function openModal(p) {
 $("#modalClose").addEventListener("click", () => modal.close());
 modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); });
 
-/* ===== Menú móvil ===== */
+/*  MENU MOVIL  */
 const menuBtn = $("#menuBtn");
 const nav = $("#nav");
 
@@ -109,7 +109,7 @@ nav.querySelectorAll("a").forEach((a) =>
   })
 );
 
-/* ===== Formulario → WhatsApp ===== */
+/* FORMULARIO → WHATSAPP  */
 const form = $("#contactForm");
 
 form.addEventListener("submit", (e) => {
